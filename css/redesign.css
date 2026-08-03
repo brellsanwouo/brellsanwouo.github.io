@@ -699,6 +699,7 @@ a { color: inherit; }
 
 .project-icon { display: grid; place-items: center; width: 62px; height: 62px; border: 3px solid var(--ink); border-radius: 0; color: var(--ink); font-size: 1.2rem; background: var(--accent); transform: none; }
 .project-card-agentlantern .project-icon { background: var(--accent-2); }
+.project-card-agent-grid-search .project-icon { background: #79d7ff; }
 .project-card-gear .project-icon { background: #aaa2ff; }
 .project-card-energy .project-icon { background: #f5d76e; }
 .project-card-open-knowledge .project-icon { background: #f5d76e; }

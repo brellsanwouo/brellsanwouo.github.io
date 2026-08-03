@@ -44,6 +44,13 @@ function setupHighlights() {
 
   const highlights = [
     {
+      title: 'Estimation of the Energy Consumption of AI-based Multi-Agent Systems',
+      meta: 'COMPAS 2026 · Poster · Anglet, France',
+      desc: 'Poster presented on 2 July 2026 at the COMPAS conference.',
+      link: 'https://drive.google.com/file/d/1fVtsevHk9eRbbKnNFao2mdNXuzz1eJ6z/view?usp=sharing',
+      image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Plage_de_Marinella.jpg/960px-Plage_de_Marinella.jpg'
+    },
+    {
       title: 'GDR SciLog — GT IA Research Talk',
       meta: 'GDR SciLog 2026 · GT IA · Lille, France',
       desc: 'Research work and project presentation delivered on 2 June 2026 at Polytech Lille.',
