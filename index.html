@@ -1,569 +1,796 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brell Sanwouo — AI &amp; Software Engineering Researcher</title>
-  <meta name="description" content="Brell Sanwouo is a PhD researcher working on autonomous software, self-adaptive systems, AI agents, and software engineering." />
-  <meta name="theme-color" content="#071c24" />
-  <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
-  <link rel="stylesheet" href="./css/ashmi-template.css" />
-  <link rel="stylesheet" href="./css/redesign.css" />
+
+    <meta charset="utf-8"/>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0"/>
+
+    <title>Brell Sanwouo — AI &amp; Software Engineering Researcher</title>
+
+    <meta name="description"
+          content="Brell Sanwouo, PhD in Computer Science from the University of Lille. Research in AI and software engineering, agentic AI, self-adaptive systems, and cybersecurity through KAUSYN."/>
+
+    <meta name="theme-color" content="#ffffff"/>
+
+    <link rel="icon"
+          href="./images/favicon.svg"
+          type="image/svg+xml"/>
+
+    <link rel="stylesheet" href="./css/redesign.css"/>
+
+
 </head>
-<body>
-  <a class="skip-link" href="#about-me">Skip to content</a>
-  <div id="home">
-    <nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
-      <div class="navbar-brand">
-        <a class="navbar-item ab" href="#home">My Portfolio</a>
-        <button
-          role="button"
-          class="navbar-burger"
-          aria-label="menu"
-          aria-expanded="false"
-          data-target="navbar-menu"
-        >
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
 
-      <div id="navbar-menu" class="navbar-menu">
-        <div class="navbar-end">
-          <a class="navbar-item" href="#home" aria-current="page">Home</a>
-          <a class="navbar-item" href="#about-me">Research</a>
-          <a class="navbar-item" href="./publications.html">Publications</a>
-          <a class="navbar-item" href="./projects.html">Projects</a>
-          <a class="navbar-item nav-cv-link" href="./cv.html">CV <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-        </div>
-      </div>
-    </nav>
+<body id="top">
 
-    <section class="Home centeredContainer">
-      <div class="tile is-ancestor">
-        <div class="tile is-parent is-vertical blocks">
-          <div class="tile is-child box">
-            <div class="HeroCV_heroCVContainer__qrVoP">
-              <div class="HeroCV_heroCVImageWrapper__9x_V9">
-                <img
-                  src="./images/Brell_Sanwouo.jpeg"
-                  alt="Brell SANWOUO"
-                  class="HeroCV_heroCVImage__IYv9V"
-                />
-              </div>
+<a class="skip-link" href="#page-title">
+    Skip to content
+</a>
 
-              <div class="HeroCV_heroCVBio__lUZhi">
-                <div class="HeroCV_heroCVNameBlock__E_9p5">
-                  <div style="display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap">
-                    <span class="HeroCV_heroCVName__ebTLF">Brell SANWOUO</span>
-                    <span class="HeroCV_heroCVPronouns__ffQbK">PhD</span>
-                  </div>
-                  <div class="HeroCV_heroCVSmallText__XUwIs">MSc. Artificial Intelligence</div>
-                  <div class="HeroCV_heroCVBioText__sidPM">
-                    <p style="color: #0a478a">PhD Candidate @ Inria Lille / University of Lille</p>
-                    <p class="hero-secondary">
-                      Self-Adaptive System &middot; Autonomous System &middot; AI &middot; Multi-agent System Modeling &middot; World Model &middot; Digital Twins
-                    </p>
-                  </div>
-                </div>
+<div id="home">
 
-                <div class="HeroCV_heroCVSocialsAndButtonRow__Bt_Jy">
-                  <div class="HeroCV_heroCVSocials__eqHfR">
-                    <div class="level hero-social-level">
-                      <a href="mailto:brell.sanwouo@inria.fr" target="_blank" rel="noopener noreferrer" class="hero-icon-link" aria-label="Email">
-                        <i class="fa-solid fa-envelope"></i>
-                      </a>
-                      <a href="https://www.linkedin.com/in/brell-sanwouo/" target="_blank" rel="noopener noreferrer" class="hero-icon-link" aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin"></i>
-                      </a>
-                      <a href="https://scholar.google.com/citations?hl=fr&user=dxPJAXsAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer" class="hero-icon-link" aria-label="Google Scholar">
-                        <i class="fa-brands fa-google"></i>
-                      </a>
-                      <a href="https://x.com/SanwouoBrell" target="_blank" rel="noopener noreferrer" class="hero-icon-link" aria-label="X">
-                        <i class="fa-brands fa-x-twitter"></i>
-                      </a>
-                      <a href="https://www.kaggle.com/brellsanwouo" target="_blank" rel="noopener noreferrer" class="hero-icon-link" aria-label="Kaggle">
-                        <i class="fa-brands fa-kaggle"></i>
-                      </a>
-                    </div>
-                  </div>
+    <main class="Home centeredContainer">
 
-                  <div class="HeroCV_heroCVButtonGroup__uWEI1">
-                    <a href="mailto:brell.sanwouo@inria.fr">
-                      <button class="HeroCV_heroCVButtonSecondary__nSjxb">
-                        <i class="fa fa-envelope" aria-hidden="true" style="margin-right: 0.5em"></i>Contact Me
-                      </button>
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <!-- ========================================= -->
+        <!-- NAVIGATION                                -->
+        <!-- ========================================= -->
 
-          <div class="tile is-child box flat-section">
-            <p class="section-heading">Recent Highlights</p>
-            <div id="highlights" class="highlight-wrapper">
-              <div class="slideshow-container">
-                <button class="prev" type="button" aria-label="Previous highlight">&#10094;</button>
-                <div class="highlight-card">
-                  <div class="highlight-content" id="highlight-content"></div>
-                </div>
-                <button class="next" type="button" aria-label="Next highlight">&#10095;</button>
-              </div>
-              <div class="dot-container" id="highlight-dots"></div>
-            </div>
-          </div>
+        <header class="site-header">
 
-          <div class="tile is-child box">
-            <p class="section-heading">Research Focus</p>
-            <div id="about-me" class="content">
-              <div class="about-me-text">
-                <p>
-                  I am a <strong>PhD student</strong> at <strong>Inria Lille</strong> and the
-                  <strong>University of Lille</strong>, where I work at the intersection of
-                  <strong>AI and Software Engineering (AI4SE and SE4AI)</strong>. My goal is to design methods that make software systems and
-                  software engineers more <strong>resilient, adaptive, and efficient</strong>.
-                </p>
-                <p>
-                  My research covers <strong>software architecture</strong>, <strong>self-adaptive and autonomous systems</strong>,
-                  <strong>AI agents</strong>, and <strong>empirical software engineering</strong>. A core part of my work is the modeling of
-                  <strong>multi-agent systems</strong>, software system structures, and behavioral models for
-                  <strong>adaptation and autonomy at runtime</strong>.
-                </p>
-                <p>
-                  I am also interested in <strong>reliable and reproducible AI for Software Engineering</strong>, with a
-                  strong focus on <strong>innovation</strong> and on translating research results into
-                  <strong>concrete, real-world software engineering practices</strong>.
-                </p>
-              </div>
-              <div class="research-keywords" aria-label="Research keywords">
-                <span class="research-keywords-label">Keywords</span>
-                <span>AI4SE</span>
-                <span>SE4AI</span>
-                <span>Self-adaptive systems</span>
-                <span>Autonomous systems</span>
-                <span>AI agents</span>
-                <span>Multi-agent systems</span>
-                <span>Runtime adaptation</span>
-              </div>
-            </div>
-          </div>
+            <nav aria-label="Pages" class="menu-pages">
 
-          <div class="tile is-child box">
-            <div id="publications" class="content rows">
-              <p class="section-heading">Selected Publications</p>
-              <div class="publications-text">
-                <div class="item publication-item">
-                  <a href="https://hal.science/hal-05402186/" class="publication-title-link-hover" target="_blank" rel="noopener noreferrer">
-                    <b><span>Dynamic Agent Generation for Self-Adaptive Root Cause Analysis</span></b>
-                  </a>
-                  <p>
-                    <span><i style="text-decoration: underline">Brell SANWOUO</i>, Cl&eacute;ment Quinton, and Paul Temple</span>,
-                    <a href="https://hal.science/hal-05402186/" target="_blank" rel="noopener noreferrer" class="pub-venue-link">
-                      SEAMS 2026 (Rank A)
-                    </a>. April 2026.
-                  </p>
-                  <span class="tag is-primary is-normal">
-                    <a href="https://hal.science/hal-05402186/" target="_blank" rel="noopener noreferrer">PDF</a>
-                  </span>
-                  <span class="tag is-info is-normal">
-                    <a href="https://hal.science/hal-05402186v1/bibtex" target="_blank" rel="noopener noreferrer">BibTeX</a>
-                  </span>
-                </div>
-
-                <div class="item publication-item">
-                  <a
-                    href="https://conf.researchr.org/program/seams-2026/program-seams-2026/?date=Tue%2014%20Apr%202026&room=Oceania%20II&prog=Your%20Program&track=SEAMS%20Artifact%20Track"
-                    class="publication-title-link-hover"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <b><span>Artifact of Dynamic Agent Generation for Self-Adaptive Root Cause Analysis</span></b>
-                  </a> 
-                  <span class="artifact-award-badge">
-                        <i class="fa-solid fa-award" aria-hidden="true"></i>
-                        Best Artifact Award
-                  </span>
-                  <p>
-                    <span><i style="text-decoration: underline">Brell SANWOUO</i>, Paul Temple, and Cl&eacute;ment Quinton</span>,
-                    <a
-                      href="https://conf.researchr.org/track/seams-2026/seams-2026-artifact-track"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="pub-venue-link"
-                    >
-                      SEAMS 2026 (Rank A) - Artifact Track
-                    </a>. April 2026.
-                  </p>
-                  <span class="tag is-primary is-normal">
-                    <a href="https://zenodo.org/records/18302941" target="_blank" rel="noopener noreferrer">Artifact</a>
-                  </span>
-                  <span class="tag is-info is-normal">
-                    <a href="https://hal.science/hal-05402186v1/bibtex" target="_blank" rel="noopener noreferrer">BibTeX</a>
-                  </span>
-                </div>
-
-                <div class="item publication-item">
-                  <a href="https://hal.science/hal-05082732" class="publication-title-link-hover" target="_blank" rel="noopener noreferrer">
-                    <b>
-                      <span>Generative AI-based Adaptation in Microservices Architectures: A Systematic Mapping Study</span>
-                    </b>
-                  </a>
-                  <p>
-                    <span><i style="text-decoration: underline">Brell SANWOUO</i>, Cl&eacute;ment Quinton, and Paul Temple</span>,
-                    <a href="https://hal.science/hal-05082732" target="_blank" rel="noopener noreferrer" class="pub-venue-link">
-                      ICWS 2025 (Rank A)
-                    </a>. July 2025.
-                  </p>
-                  <span class="tag is-primary is-normal">
-                    <a href="https://hal.science/hal-05082732" target="_blank" rel="noopener noreferrer">PDF</a>
-                  </span>
-                  <span class="tag is-info is-normal">
-                    <a href="https://hal.science/hal-05082732v2/bibtex" target="_blank" rel="noopener noreferrer">BibTeX</a>
-                  </span>
-                </div>
-
-                <a class="section-page-link" href="./publications.html">
-                  View all publications <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                <a aria-current="page"
+                   class="menu-button"
+                   href="./index.html">
+                    Home
                 </a>
-              </div>
-            </div>
-          </div>
 
-          <div class="tile is-child box">
-            <div id="projects" class="content rows">
-              <p class="section-heading">Projects</p>
-              <div class="project-grid">
-                <article class="project-card">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-diagram-project"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>AWARE</h3>
-                      <span class="project-status">Research Artifact</span>
-                    </div>
-                    <p>
-                      A minimal Assess prototype for telemetry-based root-cause analysis. It combines a Parser agent,
-                      an Executor agent, and dynamic analysis sub-agents to turn an incident question into a validated
-                      BuildSpec and an execution report.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Root-cause analysis</span>
-                      <span>Telemetry</span>
-                      <span>Multi-agent systems</span>
-                      <span>BuildSpec</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/Aware/" target="_blank" rel="noopener noreferrer">
-                        Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                      <a class="inline-card-link" href="./projects.html">
-                        View all projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+                <a class="menu-button"
+                   href="./publications.html">
+                    Publications
+                </a>
 
-                <article class="project-card project-card-agentlantern">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-lightbulb"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>AgentLantern</h3>
-                      <span class="project-status">Developer Tool</span>
-                    </div>
-                    <p>
-                      A CLI devtool that documents, lints, inspects, plays, and replays multi-agent AI systems across
-                      major Python and JavaScript agent frameworks.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Multi-agent AI</span>
-                      <span>CLI</span>
-                      <span>Documentation</span>
-                      <span>Live replay</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/agentlantern/" target="_blank" rel="noopener noreferrer">
-                        Open documentation <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/agentlantern" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+                <a class="menu-button"
+                   href="./projects.html">
+                    Projects
+                </a>
 
-                <article class="project-card project-card-agent-grid-search">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>AgentGridSearch</h3>
-                      <span class="project-status project-status-progress">In Development</span>
-                    </div>
-                    <p>
-                      A Python tool for reproducible grid search and multi-objective ranking of agentic systems.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Agentic systems</span>
-                      <span>Grid search</span>
-                      <span>Multi-objective ranking</span>
-                      <span>Reproducibility</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/AgentGridSearch" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+                <a aria-label="Download CV (PDF)"
+                   class="menu-button cv-download"
+                   href="https://drive.google.com/uc?export=download&amp;id=1WW7l7eGjaChTJJyIi2Ur_SgzzgEPmdRl">
+                    CV (PDF)
+                    <span aria-hidden="true"
+                          class="action-mark">↓</span>
+                </a>
 
-                <article class="project-card project-card-gear">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-gears"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>GEAR Framework</h3>
-                      <span class="project-status">Research Framework</span>
-                    </div>
-                    <p>
-                      A framework-independent design layer for portable multi-agent systems, using feature-model-based
-                      specifications to generate configurations and executable code for multiple agent frameworks.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Portable MAS</span>
-                      <span>Feature models</span>
-                      <span>Code generation</span>
-                      <span>Variability</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/gear-framework" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+            </nav>
 
-                <article class="project-card project-card-energy">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-bolt"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>Agent Energy Consumption</h3>
-                      <span class="project-status project-status-progress">In Progress</span>
-                    </div>
-                    <p>
-                      An ongoing research project studying how to observe and measure the energy consumption of
-                      multi-agent AI systems across different execution configurations.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Sustainable AI</span>
-                      <span>Energy measurement</span>
-                      <span>Multi-agent systems</span>
-                      <span>Observability</span>
-                    </div>
-                    <button class="project-private-button" type="button" disabled aria-label="Private project; link unavailable">
-                      <i class="fa-solid fa-lock" aria-hidden="true"></i>
-                      Private project · Work in progress
-                    </button>
-                  </div>
-                </article>
+            <nav aria-label="Contact and research profiles"
+                 class="menu-profiles">
 
-                <article class="project-card project-card-open-knowledge">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-book-open"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h3>Open Knowledge · Learnix</h3>
-                      <span class="project-status">Open Learning Platform</span>
-                    </div>
-                    <p>
-                      A free learning platform offering structured paths, open courses, and practical notebooks for
-                      Python, data science, and machine learning.
-                    </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Open knowledge</span>
-                      <span>Python</span>
-                      <span>Data science</span>
-                      <span>Machine learning</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/open-knowledge/" target="_blank" rel="noopener noreferrer">
-                        Open platform <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </div>
+                <a class="menu-button"
+                   href="mailto:brell.sanwouo@inria.fr">
+                    Email
+                </a>
 
-          <div class="tile is-child box">
-            <div id="talks" class="content rows">
-              <p class="section-heading">Talks &amp; Presentations</p>
-              <div class="activity-list">
-                <section class="talk-year-group" aria-labelledby="home-talk-year-2026">
-                  <h3 id="home-talk-year-2026" class="talk-year">2026</h3>
-                  <div class="talk-year-items">
-                    <article class="activity-item">
-                      <h3>
-                        <a href="https://2026.compas-conference.fr/programme/" target="_blank" rel="noopener noreferrer">
-                          COMPAS 2026 · Poster — Estimation of the Energy Consumption of AI-based Multi-Agent Systems
-                        </a>
-                      </h3>
-                      <p>
-                        Nathan Leblond, <i style="text-decoration: underline">Brell Sanwouo</i>, Paul Temple,
-                        Cl&eacute;ment Quinton, and Romain Rouvoy.<br />
-                        Poster presented in Anglet, France &middot; 2 July 2026.
-                      </p>
-                      <a
-                        class="inline-card-link"
-                        href="https://drive.google.com/file/d/1fVtsevHk9eRbbKnNFao2mdNXuzz1eJ6z/view?usp=sharing"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        View poster <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
-                      </a>
-                    </article>
-                    <article class="activity-item">
-                      <h3>
-                        <a href="https://scilog2026.fr/programme" target="_blank" rel="noopener noreferrer">
-                          GDR SciLog — GT IA · Research Work and Project Presentation
-                        </a>
-                      </h3>
-                      <p>Talk presented at Polytech Lille, Villeneuve-d'Ascq, France · 2 June 2026.</p>
-                    </article>
-                    <article class="activity-item">
-                      <h3>SEAMS — Research Track · Dynamic Agent Generation for Self-Adaptive Root Cause Analysis</h3>
-                      <p>Presented in Rio de Janeiro, Brazil.</p>
-                    </article>
-                    <article class="activity-item">
-                      <h3>
-                        SEAMS — Artifact Track · Artifact of Dynamic Agent Generation for Self-Adaptive Root Cause Analysis
-                        <span class="artifact-award-badge">
-                          <i class="fa-solid fa-award" aria-hidden="true"></i>
-                          Best Artifact Award
-                        </span>
-                      </h3>
-                      <p>Presented in Rio de Janeiro, Brazil.</p>
-                    </article>
-                  </div>
+                <a aria-label="Google Scholar (opens in a new tab)"
+                   class="menu-button"
+                   href="https://scholar.google.com/citations?hl=fr&amp;user=dxPJAXsAAAAJ&amp;view_op=list_works"
+                   rel="noopener noreferrer"
+                   target="_blank">
+                    Scholar
+                    <span aria-hidden="true"
+                          class="external-mark">↗</span>
+                </a>
+
+                <a aria-label="GitHub (opens in a new tab)"
+                   class="menu-button"
+                   href="https://github.com/brellsanwouo"
+                   rel="noopener noreferrer"
+                   target="_blank">
+                    GitHub
+                    <span aria-hidden="true"
+                          class="external-mark">↗</span>
+                </a>
+
+                <a aria-label="LinkedIn (opens in a new tab)"
+                   class="menu-button"
+                   href="https://www.linkedin.com/in/brell-sanwouo/"
+                   rel="noopener noreferrer"
+                   target="_blank">
+                    LinkedIn
+                    <span aria-hidden="true"
+                          class="external-mark">↗</span>
+                </a>
+
+                <a aria-label="X (opens in a new tab)"
+                   class="menu-button"
+                   href="https://x.com/SanwouoBrell"
+                   rel="noopener noreferrer"
+                   target="_blank">
+                    X
+                    <span aria-hidden="true"
+                          class="external-mark">↗</span>
+                </a>
+
+            </nav>
+
+        </header>
+
+        <div class="tile is-ancestor">
+
+            <div class="tile is-parent is-vertical blocks">
+
+                <!-- ========================================= -->
+                <!-- ABOUT ME                                  -->
+                <!-- ========================================= -->
+
+                <section class="tile is-child box profile-section">
+
+                    <header class="profile">
+
+                        <h1 class="page-title profile-title"
+                            id="page-title"
+                            tabindex="-1">
+                            <span>Brell SANWOUO</span>
+                            <span class="degree-badge">PhD</span>
+                        </h1>
+
+                        <p class="profile-subtitle">
+                            AI &amp; Software Engineering Researcher
+                        </p>
+
+                    </header>
+
+                    <div class="content" id="about-me">
+
+                        <div class="about-me-text">
+
+                            <p>
+                                I hold a <strong>PhD in Computer Science</strong>
+                                from the University of Lille, where I conducted
+                                my doctoral research within the
+                                <a href="https://team.inria.fr/spirals/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">SPIRALS</a>
+                                research team at Inria.
+                            </p>
+
+                            <p>
+                                My research lies at the intersection of
+                                <strong>Artificial Intelligence and Software
+                                Engineering (AI4SE and SE4AI)</strong>, with a
+                                particular focus on agentic AI, self-adaptive
+                                software systems, and multi-agent system
+                                engineering.
+                            </p>
+
+                            <p>
+                                I am now extending my expertise into
+                                <strong>cybersecurity</strong> through
+                                <strong>KAUSYN</strong>, a deep-tech project
+                                focused on adaptive security and adaptive analysis
+                                of cyberattack propagation.
+                            </p>
+
+                        </div>
+
+                    </div>
+
                 </section>
 
-                <section class="talk-year-group" aria-labelledby="home-talk-year-2025">
-                  <h3 id="home-talk-year-2025" class="talk-year">2025</h3>
-                  <div class="talk-year-items">
-                    <article class="activity-item">
-                      <h3>ICWS · Generative AI-based Adaptation in Microservices Architectures</h3>
-                      <p>Presented in Helsinki, Finland.</p>
-                    </article>
-                    <article class="activity-item">
-                      <h3>FSE · Breaking the Loop: AWARE is the New MAPE-K</h3>
-                      <p>Presented in Trondheim, Norway.</p>
-                    </article>
-                  </div>
-                </section>
 
-                <section class="talk-year-group" aria-labelledby="home-talk-year-2024">
-                  <h3 id="home-talk-year-2024" class="talk-year">2024</h3>
-                  <div class="talk-year-items">
-                    <article class="activity-item">
-                      <h3>BENEVOL · Toward AI-based Complex Self-Adaptive Systems</h3>
-                      <p>Workshop poster presented in Namur, Belgium.</p>
-                    </article>
-                  </div>
-                </section>
-              </div>
-            </div>
-          </div>
+                <!-- ========================================= -->
+                <!-- RESEARCH DIRECTIONS                       -->
+                <!-- ========================================= -->
 
-          <div class="tile is-child box">
-            <div id="awards" class="content rows">
-              <p class="section-heading">Awards &amp; Honours</p>
-              <div class="award-list">
-                <article class="award-highlight-card">
-                  <div class="award-highlight-logo-wrap">
-                    <img src="./images/badge.jpeg" alt="Best artifact award badge" class="award-highlight-logo" loading="lazy" />
-                  </div>
-                  <div class="award-highlight-body">
-                    <div class="award-title-row">
-                      <h3>SEAMS 2026 - Best Artifact Award</h3>
-                      <span class="artifact-award-badge">
-                        <i class="fa-solid fa-award" aria-hidden="true"></i>
-                        Best Artifact Award
-                      </span>
+                <!-- Research Directions: temporarily hidden.
+                <section class="tile is-child box research-section"
+                         aria-labelledby="research-title"
+                         id="research">
+
+                    <h2 class="section-heading" id="research-title">
+                        Research Directions
+                    </h2>
+
+                    <div class="research-grid">
+
+                        <article class="research-card">
+
+                            <span class="research-label">
+                                AI4SE
+                            </span>
+
+                            <h3>
+                                AI for Software Engineering
+                            </h3>
+
+                            <p>
+                                Leveraging AI, particularly agentic
+                                systems, to support the runtime
+                                management, diagnosis, adaptation,
+                                and autonomy of complex software systems.
+                            </p>
+
+                            <ul aria-label="Research topics" class="project-tags research-keywords">
+
+                                <li>
+                                    Self-Adaptive Systems
+                                </li>
+
+                                <li>
+                                    Autonomous Software
+                                </li>
+
+                                <li>
+                                    Root Cause Analysis
+                                </li>
+
+                                <li>
+                                    Agentic AI
+                                </li>
+
+                                <li>
+                                    Software Architecture
+                                </li>
+
+                            </ul>
+
+                        </article>
+
+                        <article class="research-card">
+
+                            <span class="research-label">
+                                SE4AI
+                            </span>
+
+                            <h3>
+                                Software Engineering for AI
+                            </h3>
+
+                            <p>
+                                Engineering methods and abstractions
+                                for the specification, configuration,
+                                generation, and adaptation of
+                                AI-based multi-agent systems.
+                            </p>
+
+                            <ul aria-label="Research topics" class="project-tags research-keywords">
+
+                                <li>
+                                    Multi-Agent Systems
+                                </li>
+
+                                <li>
+                                    Variability Modeling
+                                </li>
+
+                                <li>
+                                    Framework Interoperability
+                                </li>
+
+                                <li>
+                                    Agentic System Engineering
+                                </li>
+
+                                <li>
+                                    Self-Adaptive AI
+                                </li>
+
+                            </ul>
+
+                        </article>
+
                     </div>
-                    <p class="award-highlight-meta">Artifact Track &middot; Tue 14 Apr 2026 &middot; Rio de Janeiro, Brazil</p>
-                    <p>
-                      Received the Best Artifact Award for
-                      <em>Artifact of Dynamic Agent Generation for Self-Adaptive Root Cause Analysis</em>
-                      at the SEAMS 2026 Artifact Track.
-                    </p>
-                    <!-- <div class="award-links">
-                      <a
-                        class="inline-card-link"
-                        href="https://conf.researchr.org/program/seams-2026/program-seams-2026/?date=Tue%2014%20Apr%202026&amp;room=Oceania%20II&amp;prog=Your%20Program&amp;track=SEAMS%20Artifact%20Track"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Program entry
-                      </a>
-                      <a
-                        class="inline-card-link"
-                        href="https://conf.researchr.org/track/seams-2026/seams-2026-artifact-track?#event-overview"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Artifact track
-                      </a>
-                    </div> -->
-                  </div>
-                </article>
-              </div>
+
+                </section>
+                -->
+
+
+                <!-- ========================================= -->
+                <!-- SELECTED RESEARCH PROJECTS                -->
+                <!-- ========================================= -->
+
+                <!-- Selected Projects: temporarily hidden.
+                <section class="tile is-child box projects-section"
+                         aria-labelledby="selected-projects-title"
+                         id="selected-projects">
+
+                    <h2 class="section-heading"
+                        id="selected-projects-title">
+                        Selected Projects
+                    </h2>
+
+                    <article class="selected-project">
+
+                        <div class="project-heading">
+
+                            <h3>AWARE</h3>
+
+                            <span class="project-category">
+                                AI4SE
+                            </span>
+
+                        </div>
+
+                        <p>
+                            A multi-agent framework for self-adaptive
+                            software systems, leveraging AI agents
+                            to support runtime reasoning, dynamic
+                            root cause analysis, and autonomous
+                            software adaptation.
+                        </p>
+
+                        <p class="project-award">
+                            Best Artifact Award — SEAMS 2026
+                        </p>
+
+                        <div class="project-links">
+
+                            <a aria-label="GitHub (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://github.com/brellsanwouo/AWARE"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                            <a aria-label="Publication (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://hal.science/hal-05402186/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Publication
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                            <a aria-label="Artifact (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://zenodo.org/records/18302941"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Artifact
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                            <a aria-label="Demo (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://youtu.be/r4lxA8kTueI"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Demo
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="selected-project">
+
+                        <div class="project-heading">
+
+                            <h3>GEAR</h3>
+
+                            <span class="project-category">
+                                SE4AI
+                            </span>
+
+                        </div>
+
+                        <p>
+                            A framework-independent approach for
+                            specifying, configuring, validating,
+                            and generating LLM-based multi-agent
+                            systems through variability modeling
+                            and automated transformations across
+                            agentic frameworks.
+                        </p>
+
+                        <div class="project-links">
+
+                            <a aria-label="GitHub (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://github.com/brellsanwouo/gear-framework"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                            <a aria-label="Demo (opens in a new tab)"
+                               class="inline-card-link"
+                               href="https://youtu.be/iwNi-oC2tCw"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Demo
+                                <span aria-hidden="true" class="external-mark">↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <a class="all-projects-link"
+                       href="./projects.html">
+                        View all projects <span aria-hidden="true" class="action-mark">→</span>
+                    </a>
+
+                </section>
+                -->
+
+
+                <!-- ========================================= -->
+                <!-- NEWS                                      -->
+                <!-- ========================================= -->
+
+                <section class="tile is-child box news-section"
+                         aria-labelledby="news-title"
+                         id="news">
+
+                    <h2 class="section-heading" id="news-title">
+                        News
+                    </h2>
+
+
+                    <!-- ===================================== -->
+                    <!-- 2026                                  -->
+                    <!-- ===================================== -->
+
+                    <h3 class="news-year">2026</h3>
+
+                    <ul class="news-list">
+
+                        <!-- PhD Defense -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-12-03">
+                                    03 Dec.
+                                </time>
+
+                                Successfully defended my PhD thesis,
+                                <a href="https://brellsanwouo.github.io/PhDDefense/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Toward AI-Driven Configurable
+                                    Self-Adaptive Software Systems
+                                </a>,
+                                at Inria Lille and obtained my
+                                <strong>PhD in Computer Science</strong>
+                                from the University of Lille.
+
+                            </p>
+
+                        </li>
+
+
+                        <!-- Inria Startup Studio -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-11-25">
+                                    25 Nov.
+                                </time>
+
+                                Selected to join the
+                                <a href="https://www.inriastartupstudio.fr/en/"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Inria Startup Studio
+                                </a>
+                                program starting in March 2027, to develop
+                                <strong>KAUSYN</strong>, a deep-tech cybersecurity project
+                                focused on adaptive security and adaptive analysis
+                                of cyberattack propagation.
+
+                            </p>
+
+                        </li>
+
+
+                        <!-- GDR SciLog — GT VL -->
+
+                        <li>
+                            <p>
+                                <time datetime="2026-11-17">
+                                    17 Nov.
+                                </time>
+
+                                Presented my research at the
+                                <a href="https://gdr-scilog.cnrs.fr/group/vl/"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    GDR SciLog — GT VL (Software Velocity) meeting
+                                </a>
+                                at LIP6, Paris, France.
+                            </p>
+                        </li>
+
+
+                        <!-- Research Visit — Inria Rennes -->
+
+                        <li>
+                            <p>
+                                <time datetime="2026-11-02">
+                                    02–08 Nov.
+                                </time>
+
+                                Research visit to the
+                                <a href="https://radar.inria.fr/report/2025/artishau/index.html"
+                                   rel="noopener noreferrer"
+                                   target="_blank">ARTISHAU</a>
+                                and
+                                <a href="https://www.diverse-team.fr/"
+                                   rel="noopener noreferrer"
+                                   target="_blank">DIVERSE</a>
+                                research teams at Inria Rennes, France.
+                            </p>
+                        </li>
+
+
+                        <!-- COMPAS -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-07-02">
+                                    02 Jul.
+                                </time>
+
+                                Presented a poster on
+                                <a href="https://drive.google.com/file/d/1fVtsevHk9eRbbKnNFao2mdNXuzz1eJ6z/view?usp=sharing"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    the energy consumption of
+                                    AI-based multi-agent systems
+                                </a>
+                                at COMPAS, Anglet, France.
+
+                            </p>
+
+                        </li>
+
+
+                        <!-- GDR SciLog -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-06-02">
+                                    02 Jun.
+                                </time>
+
+                                Presented my research at the
+                                <a href="https://scilog2026.fr/programme"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    GDR SciLog — GT IA meeting
+                                </a>
+                                at Polytech Lille.
+
+                            </p>
+
+                        </li>
+
+
+                        <!-- Best Artifact Award -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-04-14">
+                                    14 Apr.
+                                </time>
+
+                                Received the
+                                <strong>Best Artifact Award</strong>
+                                at SEAMS 2026 for
+                                <a href="https://zenodo.org/records/18302941"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Dynamic Agent Generation for
+                                    Self-Adaptive Root Cause Analysis
+                                </a>.
+
+                            </p>
+
+                        </li>
+
+
+                        <!-- SEAMS Paper -->
+
+                        <li>
+
+                            <p>
+
+                                <time datetime="2026-04-14">
+                                    14 Apr.
+                                </time>
+
+                                Presented
+                                <a href="https://hal.science/hal-05402186/"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Dynamic Agent Generation for
+                                    Self-Adaptive Root Cause Analysis
+                                </a>
+                                at SEAMS, Rio de Janeiro, Brazil.
+
+                            </p>
+
+                        </li>
+
+                    </ul>
+
+
+                    <!-- ===================================== -->
+                    <!-- 2025                                  -->
+                    <!-- ===================================== -->
+
+                    <h3 class="news-year">2025</h3>
+
+                    <ul class="news-list">
+
+                        <li>
+
+                            <p>
+
+                                Presented
+                                <a href="https://hal.science/hal-04992342/document"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Breaking the Loop:
+                                    AWARE is the New MAPE-K
+                                </a>
+                                at FSE, Trondheim, Norway.
+
+                            </p>
+
+                        </li>
+
+                        <li>
+
+                            <p>
+
+                                Published
+                                <a href="https://hal.science/hal-05082732"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Generative AI-based Adaptation
+                                    in Microservices Architectures:
+                                    A Systematic Mapping Study
+                                </a>
+                                at ICWS, Helsinki, Finland.
+
+                            </p>
+
+                        </li>
+
+                    </ul>
+
+
+                    <!-- ===================================== -->
+                    <!-- 2024                                  -->
+                    <!-- ===================================== -->
+
+                    <h3 class="news-year">2024</h3>
+
+                    <ul class="news-list">
+
+                        <li>
+
+                            <p>
+
+                                Presented
+                                <a href="https://inria.hal.science/hal-04896457/document"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    Toward AI-based Complex
+                                    Self-Adaptive Systems
+                                </a>
+                                at BENEVOL, Namur, Belgium.
+
+                            </p>
+
+                        </li>
+
+                        <li>
+
+                            <p>
+
+                                Published
+                                <a href="https://hal.science/hal-04703773v1/file/TS-POTHOLE.pdf"
+                                   rel="noopener noreferrer"
+                                   target="_blank">
+                                    TS-Pothole: Automated Imputation
+                                    of Missing Values in Univariate
+                                    Time Series
+                                </a>
+                                in Neural Computing and Applications.
+
+                            </p>
+
+                        </li>
+
+                    </ul>
+
+                </section>
+
             </div>
-          </div>
+
         </div>
-      </div>
-    </section>
+
+    </main>
+
+
+    <!-- ========================================= -->
+    <!-- FOOTER                                    -->
+    <!-- ========================================= -->
 
     <footer class="footer">
-      <div class="footer-shell">
-        <div class="footer-icons" aria-label="Footer links">
-          <a class="footer-icon-link" href="#home" aria-label="Home">
-            <i class="fas fa-home" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="mailto:brell.sanwouo@inria.fr" aria-label="Email">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="https://www.linkedin.com/in/brell-sanwouo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="https://scholar.google.com/citations?hl=fr&user=dxPJAXsAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
-            <i class="fa-brands fa-google" aria-hidden="true"></i>
-          </a>
-        </div>
-        <p class="footer-signature">Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> by Brell Sanwouo</p>
-      </div>
-    </footer>
-  </div>
 
-  <script src="./js/ashmi-template.js"></script>
+        <div class="footer-content">
+
+            <nav aria-label="Footer navigation"
+                 class="document-nav">
+
+                <a aria-current="page"
+                   href="./index.html">
+                    Home
+                </a>
+
+                <a href="./publications.html">
+                    Publications
+                </a>
+
+                <a href="./projects.html">
+                    Projects
+                </a>
+
+                <a aria-label="Download CV (PDF)"
+                   class="cv-download"
+                   href="https://drive.google.com/uc?export=download&amp;id=1WW7l7eGjaChTJJyIi2Ur_SgzzgEPmdRl">
+                    CV (PDF)
+                    <span aria-hidden="true"
+                          class="action-mark">↓</span>
+                </a>
+
+            </nav>
+
+            <a class="back-to-top" href="#top">
+                Back to top
+                <span aria-hidden="true"
+                      class="action-mark">↑</span>
+            </a>
+
+        </div>
+
+        <p class="footer-signature">
+
+            Brell Sanwouo ·
+
+            <a href="mailto:brell.sanwouo@inria.fr">
+                Email
+            </a>
+
+        </p>
+
+    </footer>
+
+</div>
+
 </body>
+
 </html>

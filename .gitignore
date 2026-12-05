@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor and agent settings
+/.codex
+/.vscode/
+/.idea/
+*.swp
+*.swo
+*~
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Logs and Python caches
+*.log
+__pycache__/
