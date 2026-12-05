@@ -1,271 +1,177 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Brell SANWOUO - Projects</title>
-  <meta name="description" content="Research artifacts and software projects by Brell Sanwouo in AI, autonomous systems, and software engineering." />
-  <meta name="theme-color" content="#071c24" />
-  <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
-  />
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    crossorigin="anonymous"
-    referrerpolicy="no-referrer"
-  />
-  <link rel="stylesheet" href="./css/ashmi-template.css" />
-  <link rel="stylesheet" href="./css/redesign.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Brell SANWOUO - Projects</title>
+<meta content="Research artifacts and software projects by Brell Sanwouo in AI, autonomous systems, and software engineering." name="description"/>
+<meta content="#ffffff" name="theme-color"/>
+<link href="./images/favicon.svg" rel="icon" type="image/svg+xml"/>
+
+<link href="./css/redesign.css" rel="stylesheet"/>
 </head>
-<body>
-  <a class="skip-link" href="#project-list">Skip to content</a>
-  <div id="projects-page">
-    <nav class="navbar is-fixed-top" role="navigation" aria-label="main navigation">
-      <div class="navbar-brand">
-        <a class="navbar-item ab" href="./index.html">My Portfolio</a>
-        <button
-          role="button"
-          class="navbar-burger"
-          aria-label="menu"
-          aria-expanded="false"
-          data-target="navbar-menu"
-        >
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-
-      <div id="navbar-menu" class="navbar-menu">
-        <div class="navbar-end">
-          <a class="navbar-item" href="./index.html">Home</a>
-          <a class="navbar-item" href="./index.html#about-me">Research</a>
-          <a class="navbar-item" href="./publications.html">Publications</a>
-          <a class="navbar-item" href="./projects.html" aria-current="page">Projects</a>
-          <a class="navbar-item nav-cv-link" href="./cv.html">CV <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-        </div>
-      </div>
-    </nav>
-
-    <section class="Home centeredContainer">
-      <div class="tile is-ancestor">
-        <div class="tile is-parent is-vertical blocks">
-          <div class="tile is-child box flat-section projects-page-head">
-            <p class="section-heading">Projects</p>
-            <p class="projects-page-intro">
+<body id="top">
+<a class="skip-link" href="#page-title">Skip to content</a>
+<div id="projects-page">
+<main class="Home centeredContainer"><header class="site-header"><nav aria-label="Pages" class="menu-pages"><a class="menu-button" href="./index.html">Home</a><a class="menu-button" href="./publications.html">Publications</a><a aria-current="page" class="menu-button" href="./projects.html">Projects</a><a aria-label="Download CV (PDF)" class="menu-button cv-download" href="https://drive.google.com/uc?export=download&amp;id=1WW7l7eGjaChTJJyIi2Ur_SgzzgEPmdRl">CV (PDF)<span aria-hidden="true" class="action-mark">↓</span></a></nav><nav aria-label="Contact and research profiles" class="menu-profiles"><a class="menu-button" href="mailto:brell.sanwouo@inria.fr">Email</a><a aria-label="Google Scholar (opens in a new tab)" class="menu-button" href="https://scholar.google.com/citations?hl=fr&amp;user=dxPJAXsAAAAJ&amp;view_op=list_works" rel="noopener noreferrer" target="_blank">Scholar<span aria-hidden="true" class="external-mark">↗</span></a><a aria-label="GitHub (opens in a new tab)" class="menu-button" href="https://github.com/brellsanwouo" rel="noopener noreferrer" target="_blank">GitHub<span aria-hidden="true" class="external-mark">↗</span></a><a aria-label="LinkedIn (opens in a new tab)" class="menu-button" href="https://www.linkedin.com/in/brell-sanwouo/" rel="noopener noreferrer" target="_blank">LinkedIn<span aria-hidden="true" class="external-mark">↗</span></a><a aria-label="X (opens in a new tab)" class="menu-button" href="https://x.com/SanwouoBrell" rel="noopener noreferrer" target="_blank">X<span aria-hidden="true" class="external-mark">↗</span></a></nav></header>
+<div class="tile is-ancestor">
+<div class="tile is-parent is-vertical blocks">
+<div class="tile is-child box flat-section projects-page-head">
+<h1 class="page-title" id="page-title" tabindex="-1">Projects</h1>
+<p class="projects-page-intro">
               Research artifacts, prototypes, and technical projects connected to AI, software engineering,
               autonomous systems, and self-adaptation.
             </p>
-          </div>
+</div>
+<div class="tile is-child box" id="project-list">
+<div class="content rows">
+<div class="project-grid project-grid-page">
+<article class="project-card project-card-featured">
 
-          <div id="project-list" class="tile is-child box">
-            <div class="content rows">
-              <div class="project-grid project-grid-page">
-                <article class="project-card project-card-featured">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-diagram-project"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>AWARE</h2>
-                      <span class="project-status">Research Artifact</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>AWARE</h2>
+<span class="project-status">Research Artifact</span>
+</div>
+<p>
                       Aware is a minimal Assess prototype for telemetry-based root-cause analysis. It combines a Parser
                       agent, an Executor agent, and dynamic analysis sub-agents to turn an incident question into a
                       validated BuildSpec and an execution report.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Root-cause analysis</span>
-                      <span>Telemetry</span>
-                      <span>Multi-agent systems</span>
-                      <span>BuildSpec</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/Aware/" target="_blank" rel="noopener noreferrer">
-                        Open project <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                      <a class="inline-card-link" href="https://hal.science/hal-04992342/document" target="_blank" rel="noopener noreferrer">
-                        Read paper <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+<ul aria-label="Project topics" class="project-tags">
+<li>Root-cause analysis</li>
+<li>Telemetry</li>
+<li>Multi-agent systems</li>
+<li>BuildSpec</li>
+</ul>
+<div class="project-links">
+<a aria-label="Open project (opens in a new tab)" class="inline-card-link" href="https://brellsanwouo.github.io/Aware/" rel="noopener noreferrer" target="_blank">Open project<span aria-hidden="true" class="external-mark">↗</span></a>
+<a aria-label="Read paper (opens in a new tab)" class="inline-card-link" href="https://hal.science/hal-04992342/document" rel="noopener noreferrer" target="_blank">Read paper<span aria-hidden="true" class="external-mark">↗</span></a>
+</div>
+</div>
+</article>
+<article class="project-card project-card-agentlantern">
 
-                <article class="project-card project-card-agentlantern">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-lightbulb"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>AgentLantern</h2>
-                      <span class="project-status">Developer Tool</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>AgentLantern</h2>
+<span class="project-status">Developer Tool</span>
+</div>
+<p>
                       AgentLantern is a CLI devtool for multi-agent AI systems. It detects the framework, documents and
                       lints the architecture, inspects the project model, and provides a live animated playground with
                       saved-run replay and comparison capabilities.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Multi-agent AI</span>
-                      <span>CLI</span>
-                      <span>Documentation</span>
-                      <span>Linting</span>
-                      <span>Live replay</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/agentlantern/" target="_blank" rel="noopener noreferrer">
-                        Open documentation <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/agentlantern" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+<ul aria-label="Project topics" class="project-tags">
+<li>Multi-agent AI</li>
+<li>CLI</li>
+<li>Documentation</li>
+<li>Linting</li>
+<li>Live replay</li>
+</ul>
+<div class="project-links">
+<a aria-label="Open documentation (opens in a new tab)" class="inline-card-link" href="https://brellsanwouo.github.io/agentlantern/" rel="noopener noreferrer" target="_blank">Open documentation<span aria-hidden="true" class="external-mark">↗</span></a>
+<a aria-label="View source (opens in a new tab)" class="inline-card-link" href="https://github.com/brellsanwouo/agentlantern" rel="noopener noreferrer" target="_blank">View source<span aria-hidden="true" class="external-mark">↗</span></a>
+</div>
+</div>
+</article>
+<article class="project-card project-card-agent-grid-search">
 
-                <article class="project-card project-card-agent-grid-search">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-magnifying-glass-chart"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>AgentGridSearch</h2>
-                      <span class="project-status project-status-progress">In Development</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>AgentGridSearch</h2>
+<span class="project-status project-status-progress">In Development</span>
+</div>
+<p>
                       AgentGridSearch is a Python tool for reproducible grid search and multi-objective ranking of
                       agentic systems.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Agentic systems</span>
-                      <span>Grid search</span>
-                      <span>Multi-objective ranking</span>
-                      <span>Reproducibility</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/AgentGridSearch" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+<ul aria-label="Project topics" class="project-tags">
+<li>Agentic systems</li>
+<li>Grid search</li>
+<li>Multi-objective ranking</li>
+<li>Reproducibility</li>
+</ul>
+<div class="project-links">
+<a aria-label="View source (opens in a new tab)" class="inline-card-link" href="https://github.com/brellsanwouo/AgentGridSearch" rel="noopener noreferrer" target="_blank">View source<span aria-hidden="true" class="external-mark">↗</span></a>
+</div>
+</div>
+</article>
+<article class="project-card project-card-gear">
 
-                <article class="project-card project-card-gear">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-gears"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>GEAR Framework</h2>
-                      <span class="project-status">Research Framework</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>GEAR Framework</h2>
+<span class="project-status">Research Framework</span>
+</div>
+<p>
                       GEAR separates the conceptual design of a multi-agent system from its execution framework. It uses
                       feature-model-based specifications to model agents, workflows, constraints, and variation points,
                       then generates framework-specific configurations and executable code from the same portable design.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Portable MAS</span>
-                      <span>Feature models</span>
-                      <span>Code generation</span>
-                      <span>Variability management</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/gear-framework" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
+<ul aria-label="Project topics" class="project-tags">
+<li>Portable MAS</li>
+<li>Feature models</li>
+<li>Code generation</li>
+<li>Variability management</li>
+</ul>
+<div class="project-links">
+<a aria-label="View source (opens in a new tab)" class="inline-card-link" href="https://github.com/brellsanwouo/gear-framework" rel="noopener noreferrer" target="_blank">View source<span aria-hidden="true" class="external-mark">↗</span></a>
+</div>
+</div>
+</article>
+<article class="project-card project-card-energy">
 
-                <article class="project-card project-card-energy">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-bolt"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>Agent Energy Consumption</h2>
-                      <span class="project-status project-status-progress">In Progress</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>Agent Energy Consumption</h2>
+<span class="project-status project-status-progress">In Progress</span>
+</div>
+<p>
                       An ongoing research project studying how to observe and measure the energy consumption of
                       multi-agent AI systems across different execution and infrastructure configurations.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Sustainable AI</span>
-                      <span>Energy measurement</span>
-                      <span>Multi-agent systems</span>
-                      <span>Observability</span>
-                    </div>
-                    <button class="project-private-button" type="button" disabled aria-label="Private project; link unavailable">
-                      <i class="fa-solid fa-lock" aria-hidden="true"></i>
-                      Private project · Work in progress
-                    </button>
-                  </div>
-                </article>
+<ul aria-label="Project topics" class="project-tags">
+<li>Sustainable AI</li>
+<li>Energy measurement</li>
+<li>Multi-agent systems</li>
+<li>Observability</li>
+</ul>
+<p class="project-private-note">Private project · Work in progress</p>
+</div>
+</article>
+<article class="project-card project-card-open-knowledge">
 
-                <article class="project-card project-card-open-knowledge">
-                  <div class="project-icon" aria-hidden="true">
-                    <i class="fa-solid fa-book-open"></i>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-title-row">
-                      <h2>Open Knowledge · Learnix</h2>
-                      <span class="project-status">Open Learning Platform</span>
-                    </div>
-                    <p>
+<div class="project-body">
+<div class="project-title-row">
+<h2>Open Knowledge · Learnix</h2>
+<span class="project-status">Open Learning Platform</span>
+</div>
+<p>
                       Learnix is a free and open learning platform for Python, data science, and machine learning. It
                       combines structured learning paths, accessible courses, and practical notebooks so learners can
                       understand concepts and immediately apply them.
                     </p>
-                    <div class="project-tags" aria-label="Project topics">
-                      <span>Open knowledge</span>
-                      <span>Python</span>
-                      <span>Data science</span>
-                      <span>Machine learning</span>
-                    </div>
-                    <div class="project-links">
-                      <a class="inline-card-link" href="https://brellsanwouo.github.io/open-knowledge/" target="_blank" rel="noopener noreferrer">
-                        Open platform <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-                      </a>
-                      <a class="inline-card-link" href="https://github.com/brellsanwouo/open-knowledge" target="_blank" rel="noopener noreferrer">
-                        View source <i class="fa-brands fa-github" aria-hidden="true"></i>
-                      </a>
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      <div class="footer-shell">
-        <div class="footer-icons" aria-label="Footer links">
-          <a class="footer-icon-link" href="./index.html" aria-label="Home">
-            <i class="fas fa-home" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="mailto:brell.sanwouo@inria.fr" aria-label="Email">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="https://www.linkedin.com/in/brell-sanwouo/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-          </a>
-          <a class="footer-icon-link" href="https://scholar.google.com/citations?hl=fr&user=dxPJAXsAAAAJ&view_op=list_works" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
-            <i class="fa-brands fa-google" aria-hidden="true"></i>
-          </a>
-        </div>
-        <p class="footer-signature">Made with <i class="fa-solid fa-heart" aria-hidden="true"></i> by Brell Sanwouo</p>
-      </div>
-    </footer>
-  </div>
-
-  <script src="./js/ashmi-template.js"></script>
+<ul aria-label="Project topics" class="project-tags">
+<li>Open knowledge</li>
+<li>Python</li>
+<li>Data science</li>
+<li>Machine learning</li>
+</ul>
+<div class="project-links">
+<a aria-label="Open platform (opens in a new tab)" class="inline-card-link" href="https://brellsanwouo.github.io/open-knowledge/" rel="noopener noreferrer" target="_blank">Open platform<span aria-hidden="true" class="external-mark">↗</span></a>
+<a aria-label="View source (opens in a new tab)" class="inline-card-link" href="https://github.com/brellsanwouo/open-knowledge" rel="noopener noreferrer" target="_blank">View source<span aria-hidden="true" class="external-mark">↗</span></a>
+</div>
+</div>
+</article>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="footer"><div class="footer-content"><nav aria-label="Footer navigation" class="document-nav"><a href="./index.html">Home</a><a href="./publications.html">Publications</a><a aria-current="page" href="./projects.html">Projects</a><a aria-label="Download CV (PDF)" class="cv-download" href="https://drive.google.com/uc?export=download&amp;id=1WW7l7eGjaChTJJyIi2Ur_SgzzgEPmdRl">CV (PDF)<span aria-hidden="true" class="action-mark">↓</span></a></nav><a class="back-to-top" href="#top">Back to top<span aria-hidden="true" class="action-mark">↑</span></a></div><p class="footer-signature">Brell Sanwouo · <a href="mailto:brell.sanwouo@inria.fr">Email</a></p></footer>
+</div>
 </body>
 </html>
